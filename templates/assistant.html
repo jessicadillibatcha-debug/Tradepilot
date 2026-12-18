@@ -1,0 +1,86 @@
+
+{% extends "base.html" %}
+
+{% block title %}AI Export Assistant | TradePilot{% endblock %}
+{% block page_heading %}AI Export Assistant{% endblock %}
+
+{% block content %}
+
+<div class="tool-intro">
+    <span class="hero-tag">INTELLIGENT EXPORT SUPPORT</span>
+    <h1 class="page-title">AI Export Assistant</h1>
+    <p class="page-subtitle">
+        Get assistance with export procedures, documentation and international trade.
+    </p>
+</div>
+
+<div class="assistant-layout">
+
+    <div class="card assistant-card">
+
+        <div class="assistant-header">
+            <div class="assistant-avatar">AI</div>
+            <div>
+                <h3>TradePilot Assistant</h3>
+                <p>Export Knowledge Support</p>
+            </div>
+        </div>
+
+        <div class="chat-welcome">
+            <h3>Hello! How can I help you?</h3>
+            <p>
+                Ask me about export documentation, tariffs,
+                invoices, currency conversion or export procedures.
+            </p>
+        </div>
+
+        <label for="userQuestion">Your Question</label>
+
+        <textarea
+            id="userQuestion"
+            rows="5"
+            placeholder="Example: What documents are required for exporting cotton?"
+        ></textarea>
+
+        <button onclick="askAssistant()" class="tool-button">
+            Ask Assistant →
+        </button>
+
+        <div id="assistantResult" class="result-box">
+            Your answer will appear here.
+        </div>
+
+    </div>
+
+    <div class="card info-card">
+        <h3>Suggested Topics</h3>
+
+        <div class="suggestion-item">
+            <strong>Export Documentation</strong>
+            <p>Understand common export documents.</p>
+        </div>
+
+        <div class="suggestion-item">
+            <strong>Tariff Information</strong>
+            <p>Learn about import duties and tariffs.</p>
+        </div>
+
+        <div class="suggestion-item">
+            <strong>Export Procedures</strong>
+            <p>Explore the basic export process.</p>
+        </div>
+
+        <div class="suggestion-item">
+            <strong>Commercial Invoice</strong>
+            <p>Understand invoice requirements.</p>
+        </div>
+
+        <p class="tariff-note">
+            This prototype provides basic rule-based responses.
+            Advanced NLP functionality will be integrated separately.
+        </p>
+    </div>
+
+</div>
+
+{% endblock %}

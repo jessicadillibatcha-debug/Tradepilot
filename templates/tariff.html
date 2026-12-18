@@ -1,0 +1,63 @@
+
+{% extends "base.html" %}
+
+{% block title %}Tariff Estimation | TradePilot{% endblock %}
+{% block page_heading %}Tariff Estimation{% endblock %}
+
+{% block content %}
+
+<div class="tool-intro">
+    <span class="hero-tag">INTERNATIONAL TRADE COSTS</span>
+    <h1 class="page-title">Tariff Estimation</h1>
+    <p class="page-subtitle">
+        Estimate import duties and calculate the total product cost.
+    </p>
+</div>
+
+<div class="tool-container">
+
+    <div class="card tool-card">
+        <h2>Calculate Your Tariff</h2>
+        <p>Enter your product details to estimate tariff charges.</p>
+
+        <label for="product">Product Name</label>
+        <input type="text" id="product" placeholder="Example: Cotton">
+
+        <label for="productValue">Product Value</label>
+        <input type="number" id="productValue" placeholder="Enter product value" min="0" step="any">
+
+        <label for="tariffRate">Tariff Rate (%)</label>
+        <input type="number" id="tariffRate" placeholder="Enter tariff percentage" min="0" step="any">
+
+        <button onclick="calculateTariff()" class="tool-button">
+            Calculate Tariff →
+        </button>
+
+        <div id="tariffResult" class="result-box">
+            Your tariff estimation will appear here.
+        </div>
+    </div>
+
+    <div class="card info-card">
+        <h3>Understanding Tariffs</h3>
+        <p>
+            A tariff is a tax imposed on imported goods.
+            It can affect the final cost of products in international trade.
+        </p>
+
+        <div class="info-highlight">
+            <strong>Calculation Formula</strong>
+            <p>Tariff Amount = Product Value × Tariff Rate / 100</p>
+            <p>Total Cost = Product Value + Tariff Amount</p>
+        </div>
+
+        <p class="tariff-note">
+            Note: The tariff rate entered is a user-provided estimate.
+            Actual rates depend on product classification, destination
+            country and applicable trade rules.
+        </p>
+    </div>
+
+</div>
+
+{% endblock %}

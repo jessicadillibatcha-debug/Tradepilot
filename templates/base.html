@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}TradePilot{% endblock %}</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    {% block extra_css %}{% endblock %}
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">T</div>
+            <span>TradePilot</span>
+        </div>
+
+        <p class="menu-label">MAIN MENU</p>
+
+        <nav class="sidebar-nav">
+            <a href="{{ url_for('dashboard') }}">Dashboard</a>
+            <a href="{{ url_for('currency') }}">Currency Converter</a>
+            <a href="{{ url_for('tariff') }}">Tariff Estimation</a>
+            <a href="{{ url_for('invoice') }}">Invoice Generator</a>
+            <a href="{{ url_for('documents') }}">Export Documents</a>
+            <a href="{{ url_for('assistant') }}">AI Assistant</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="profile-icon">U</div>
+            <div>
+                <strong>TradePilot User</strong>
+                <small>Export Management</small>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <span class="topbar-label">EXPORT MANAGEMENT PLATFORM</span>
+                <h2>{% block page_heading %}Dashboard{% endblock %}</h2>
+            </div>
+
+            <a class="home-link" href="{{ url_for('home') }}">Visit Website ↗</a>
+        </header>
+
+        <section class="page-content">
+            {% block content %}{% endblock %}
+        </section>
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+{% block extra_js %}{% endblock %}
+
+</body>
+</html>

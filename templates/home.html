@@ -1,0 +1,95 @@
+
+{% extends "base.html" %}
+
+{% block title %}TradePilot | Smart Export Management{% endblock %}
+{% block page_heading %}Welcome to TradePilot{% endblock %}
+
+{% block content %}
+
+<section class="hero-section">
+    <div class="hero-content">
+        <span class="hero-tag">SMART EXPORT MANAGEMENT PLATFORM</span>
+
+        <h1>Manage Global Trade<br>
+            <span>Smarter & Faster.</span>
+        </h1>
+
+        <p>
+            Simplify your export journey with intelligent tools for
+            currency conversion, tariff estimation, invoice generation
+            and export documentation.
+        </p>
+
+        <div class="hero-actions">
+            <a href="{{ url_for('dashboard') }}" class="btn">
+                Explore Dashboard →
+            </a>
+            <a href="{{ url_for('assistant') }}" class="secondary-btn">
+                Try AI Assistant
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="visual-card">
+            <div class="visual-icon">🌍</div>
+            <h3>Global Trade</h3>
+            <p>One platform. Multiple export solutions.</p>
+            <div class="visual-line"></div>
+            <div class="visual-stats">
+                <div>
+                    <strong>Smart</strong>
+                    <small>Export Tools</small>
+                </div>
+                <div>
+                    <strong>AI</strong>
+                    <small>Assistance</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="home-features">
+    <div class="section-heading">
+        <span class="hero-tag">OUR SOLUTIONS</span>
+        <h2>Everything You Need to Export</h2>
+        <p>Powerful tools designed to simplify international trade.</p>
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="card feature-card">
+            <h3>Currency Converter</h3>
+            <p>Convert currencies using exchange-rate data.</p>
+            <a href="{{ url_for('currency') }}">Explore →</a>
+        </div>
+
+        <div class="card feature-card">
+            <h3>Tariff Estimation</h3>
+            <p>Estimate import duties and total product costs.</p>
+            <a href="{{ url_for('tariff') }}">Explore →</a>
+        </div>
+
+        <div class="card feature-card">
+            <h3>Invoice Generator</h3>
+            <p>Create professional commercial invoices.</p>
+            <a href="{{ url_for('invoice') }}">Explore →</a>
+        </div>
+
+        <div class="card feature-card">
+            <h3>Export Documents</h3>
+            <p>View useful export documentation checklists.</p>
+            <a href="{{ url_for('documents') }}">Explore →</a>
+        </div>
+
+        <div class="card feature-card">
+            <h3>AI Export Assistant</h3>
+            <p>Get assistance with export-related questions.</p>
+            <a href="{{ url_for('assistant') }}">Explore →</a>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

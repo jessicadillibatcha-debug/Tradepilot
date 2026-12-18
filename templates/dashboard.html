@@ -1,0 +1,77 @@
+
+{% extends "base.html" %}
+
+{% block title %}Dashboard | TradePilot{% endblock %}
+{% block page_heading %}Dashboard{% endblock %}
+
+{% block content %}
+
+<div class="welcome-section">
+    <h1 class="page-title">Welcome to TradePilot</h1>
+    <p class="page-subtitle">
+        Your smart workspace for managing international exports.
+    </p>
+</div>
+
+<div class="stats-grid">
+
+    <div class="card stat-card">
+        <span class="stat-label">Currency Tools</span>
+        <h3>01</h3>
+        <p>Exchange rate conversion</p>
+    </div>
+
+    <div class="card stat-card">
+        <span class="stat-label">Export Services</span>
+        <h3>05</h3>
+        <p>Available management tools</p>
+    </div>
+
+    <div class="card stat-card">
+        <span class="stat-label">AI Support</span>
+        <h3>24/7</h3>
+        <p>Export assistance access</p>
+    </div>
+
+</div>
+
+<div class="dashboard-heading">
+    <h2>Quick Access</h2>
+    <p>Choose a service to continue your export activities.</p>
+</div>
+
+<div class="feature-grid">
+
+    <div class="card feature-card">
+        <h3>Currency Converter</h3>
+        <p>Convert international currencies with exchange-rate data.</p>
+        <a href="{{ url_for('currency') }}">Open Tool →</a>
+    </div>
+
+    <div class="card feature-card">
+        <h3>Tariff Estimation</h3>
+        <p>Estimate tariff charges and product costs.</p>
+        <a href="{{ url_for('tariff') }}">Open Tool →</a>
+    </div>
+
+    <div class="card feature-card">
+        <h3>Invoice Generator</h3>
+        <p>Generate commercial invoices for export transactions.</p>
+        <a href="{{ url_for('invoice') }}">Open Tool →</a>
+    </div>
+
+    <div class="card feature-card">
+        <h3>Export Documents</h3>
+        <p>Explore essential export documentation checklists.</p>
+        <a href="{{ url_for('documents') }}">Open Tool →</a>
+    </div>
+
+    <div class="card feature-card">
+        <h3>AI Export Assistant</h3>
+        <p>Ask questions about export procedures and requirements.</p>
+        <a href="{{ url_for('assistant') }}">Open Assistant →</a>
+    </div>
+
+</div>
+
+{% endblock %}

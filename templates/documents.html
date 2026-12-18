@@ -1,0 +1,86 @@
+
+{% extends "base.html" %}
+
+{% block title %}Export Documents | TradePilot{% endblock %}
+{% block page_heading %}Export Documentation{% endblock %}
+
+{% block content %}
+
+<div class="tool-intro">
+    <span class="hero-tag">EXPORT DOCUMENTATION</span>
+    <h1 class="page-title">Document Checklist</h1>
+    <p class="page-subtitle">
+        Explore common documents involved in international export transactions.
+    </p>
+</div>
+
+<div class="tool-container">
+
+    <div class="card tool-card">
+        <h2>Generate Document Checklist</h2>
+        <p>Enter your export details to view a sample checklist.</p>
+
+        <label for="docProduct">Product Name</label>
+        <input type="text" id="docProduct" placeholder="Example: Cotton">
+
+        <label for="destination">Destination Country</label>
+        <select id="destination">
+            <option value="">Select destination</option>
+            <option value="USA">United States</option>
+            <option value="UK">United Kingdom</option>
+            <option value="UAE">United Arab Emirates</option>
+            <option value="Germany">Germany</option>
+        </select>
+
+        <label for="shippingMode">Shipping Mode</label>
+        <select id="shippingMode">
+            <option value="">Select shipping mode</option>
+            <option value="Air">Air Freight</option>
+            <option value="Sea">Sea Freight</option>
+        </select>
+
+        <button onclick="generateDocuments()" class="tool-button">
+            Generate Checklist →
+        </button>
+
+        <div id="documentResult" class="result-box">
+            Your document checklist will appear here.
+        </div>
+    </div>
+
+    <div class="card info-card">
+        <h3>Common Export Documents</h3>
+
+        <div class="document-item">
+            <strong>01. Commercial Invoice</strong>
+            <p>Details of the goods and transaction value.</p>
+        </div>
+
+        <div class="document-item">
+            <strong>02. Packing List</strong>
+            <p>Package contents, quantity and weight.</p>
+        </div>
+
+        <div class="document-item">
+            <strong>03. Shipping Bill</strong>
+            <p>Export customs declaration.</p>
+        </div>
+
+        <div class="document-item">
+            <strong>04. Certificate of Origin</strong>
+            <p>Indicates the country where goods originate.</p>
+        </div>
+
+        <div class="document-item">
+            <strong>05. Transport Document</strong>
+            <p>Airway Bill or Bill of Lading, depending on shipment.</p>
+        </div>
+
+        <p class="tariff-note">
+            Actual requirements vary by product, destination and applicable regulations.
+        </p>
+    </div>
+
+</div>
+
+{% endblock %}

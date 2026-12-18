@@ -1,0 +1,64 @@
+
+{% extends "base.html" %}
+
+{% block title %}Invoice Generator | TradePilot{% endblock %}
+{% block page_heading %}Invoice Generator{% endblock %}
+
+{% block content %}
+
+<div class="tool-intro">
+    <span class="hero-tag">EXPORT FINANCIAL DOCUMENTS</span>
+    <h1 class="page-title">Invoice Generator</h1>
+    <p class="page-subtitle">
+        Create commercial invoices for your international trade transactions.
+    </p>
+</div>
+
+<div class="card tool-card invoice-card">
+    <h2>Commercial Invoice Details</h2>
+    <p>Enter exporter, buyer and product information.</p>
+
+    <div class="invoice-fields">
+
+        <div>
+            <label for="seller">Exporter Name</label>
+            <input type="text" id="seller" placeholder="Enter exporter name">
+        </div>
+
+        <div>
+            <label for="buyer">Buyer Name</label>
+            <input type="text" id="buyer" placeholder="Enter buyer name">
+        </div>
+
+        <div>
+            <label for="invoiceNumber">Invoice Number</label>
+            <input type="text" id="invoiceNumber" placeholder="Example: TP-001">
+        </div>
+
+        <div>
+            <label for="itemName">Product Name</label>
+            <input type="text" id="itemName" placeholder="Enter product name">
+        </div>
+
+        <div>
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" placeholder="Enter quantity" min="1">
+        </div>
+
+        <div>
+            <label for="unitPrice">Unit Price</label>
+            <input type="number" id="unitPrice" placeholder="Enter unit price" min="0" step="any">
+        </div>
+
+    </div>
+
+    <button onclick="generateInvoice()" class="tool-button">
+        Generate Invoice →
+    </button>
+
+    <div id="invoiceResult" class="result-box">
+        Your generated invoice will appear here.
+    </div>
+</div>
+
+{% endblock %}
